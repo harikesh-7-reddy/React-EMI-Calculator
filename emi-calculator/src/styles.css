@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dcfce7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000020;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(41, 73, 78);
+    margin-bottom: 25px;
+}
+
+.inputs {
+    text-align: left;
+}
+
+h3 {
+    font-size: 15px;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.calculate {
+    background-color: blue;
+    color: white;
+}
+
+.reset {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.result {
+    text-align: center;
+    background-color: #eff6ff;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+#monthlyemi {
+    font-size: 28px;
+    font-weight: bold;
+    color: rgb(41, 73, 78);
+    margin: 10px 0;
+}
+
+/* Preserve the original body flex layout with React's root wrapper. */
+#root {
+    display: contents;
+}
